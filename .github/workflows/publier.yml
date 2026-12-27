@@ -1,0 +1,19 @@
+# Un nouveau programme vient d'être déposé : en faire la dernière release.
+name: Publier
+on:
+  push: { branches: [main], paths: [derz28.txt] }
+permissions: { contents: write }
+concurrency: publier
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          read -r _ _ v taille empreinte < derz28.txt; [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          echo "$empreinte  derz28.bin" | sha256sum -c -; [ "$(stat -c %s derz28.bin)" = "$taille" ]
+          if gh release view "v$v" > /dev/null 2>&1; then echo "Version $v déjà publiée."; exit 0; fi
+          gh release create "v$v" derz28.bin derz28.txt --target "$GITHUB_SHA" --latest --title "Version $v" --notes "Programme du boîtier, version $v."
