@@ -1,0 +1,35 @@
+LICENCE PROPRIÉTAIRE - TOUS DROITS RÉSERVÉS
+Copyright (c) 2026 DERZ Énergie - https://energie.derz.fr
+
+1. Ce que couvre cette licence
+Le programme du boîtier DERZBox (sources et fichiers compilés), ses pages, écrans, dessins, maquettes, images, modèles 3D, textes et documents, ainsi que les noms et logos DERZ, DERZ Énergie et DERZBox, appartiennent à DERZ Énergie.
+
+2. Ce qui est interdit
+Sans accord écrit préalable de DERZ Énergie, il est interdit, en tout ou partie :
+- de reproduire, copier, publier ou distribuer ces éléments ;
+- de les modifier, traduire ou adapter, ou d'en tirer un autre produit ;
+- de les vendre, louer, prêter ou concéder ;
+- d'installer le programme sur un appareil qui n'a pas été fourni par DERZ Énergie ;
+- de fabriquer ou faire fabriquer un boîtier à partir de ces éléments.
+
+3. Ce qui est permis
+Le détenteur d'un boîtier fourni par DERZ Énergie peut utiliser le programme installé sur ce boîtier et recevoir ses mises à jour, y compris celles que le boîtier télécharge lui-même. Aucun autre droit n'est accordé. La présence de fichiers dans un dépôt public ne vaut pas autorisation de les réutiliser.
+
+4. Éléments d'autres auteurs
+Certains éléments n'appartiennent pas à DERZ Énergie et gardent leur propre licence, notamment :
+- Arduino pour ESP32 : LGPL 2.1 (certaines parties sous d'autres licences)
+- ESP-IDF, d'Espressif, et Mbed TLS : Apache 2.0
+- FreeRTOS : MIT
+- lwIP et littlefs : BSD
+- QR Code generator, de Project Nayuki : MIT
+- Police Archivo, The Archivo Project Authors : SIL Open Font License 1.1
+La présente licence ne limite aucun droit accordé par ces licences, ni aucun droit que la loi ne permet pas d'écarter.
+
+5. Garantie
+Le programme est fourni en l'état, dans les limites permises par la loi. Les mesures, prix et économies affichés sont indicatifs.
+
+Demande d'autorisation : https://energie.derz.fr
+
+---
+PROPRIETARY LICENSE - ALL RIGHTS RESERVED
+Copyright (c) 2026 DERZ Énergie. No copying, modification, distribution, reuse or manufacture, in whole or in part, without prior written permission. Owners of a device supplied by DERZ Énergie may use the program installed on it and receive its updates. Third-party components keep their own licenses. The French text prevails.
