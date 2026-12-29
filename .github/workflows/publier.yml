@@ -16,4 +16,5 @@ jobs:
           read -r _ _ v taille empreinte < derz28.txt; [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
           echo "$empreinte  derz28.bin" | sha256sum -c -; [ "$(stat -c %s derz28.bin)" = "$taille" ]
           if gh release view "v$v" > /dev/null 2>&1; then echo "Version $v déjà publiée."; exit 0; fi
-          gh release create "v$v" derz28.bin derz28.txt --target "$GITHUB_SHA" --latest --title "Version $v" --notes "Programme du boîtier, version $v."
+          note=$(awk -v v="$v" '$1 == v { $1 = ""; $2 = ""; sub(/^ +/, ""); print; exit }' versions28.txt 2> /dev/null || true)
+          gh release create "v$v" derz28.bin derz28.txt --target "$GITHUB_SHA" --latest --title "Version $v" --notes "${note:-Programme du boîtier, version $v}."
