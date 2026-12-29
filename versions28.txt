@@ -1,3 +1,4 @@
+0.12.1 20261229 Compteur lu toutes les 2 s, mises à jour plus solides
 0.12.0 20261229 Réseau en grand ou maison au choix, jauge du contrat
 0.11.0 20261229 Charge de la batterie sur le réseau, choix de la version
 0.10.0 20261229 Plusieurs batteries et micro-onduleurs
