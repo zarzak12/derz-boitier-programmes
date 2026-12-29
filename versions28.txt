@@ -1,3 +1,4 @@
+0.14.1 20261229 Coût par jour, mois et année, abonnement compris
 0.14.0 20261229 Panneaux de plusieurs marques, APsystems, talon dès le début
 0.13.0 20261229 Page Diagnostic, jauge au talon, mises à jour plus fiables
 0.12.3 20261229 OpenDTU plus rapide au démarrage, Wi-Fi plus stable
