@@ -1,3 +1,4 @@
+0.12.3 20261229 OpenDTU plus rapide au démarrage, Wi-Fi plus stable
 0.12.2 20261229 Écran adapté quand la batterie est vide
 0.12.1 20261229 Compteur lu toutes les 2 s, mises à jour plus solides
 0.12.0 20261229 Réseau en grand ou maison au choix, jauge du contrat
