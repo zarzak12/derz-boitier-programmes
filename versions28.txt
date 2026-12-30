@@ -1,3 +1,4 @@
+0.16.2 20261230 Vrai coût de chaque jour, d’après les compteurs HP et HC du Linky
 0.16.1 20261230 Talon, écarts en %, une année de relevés Linky, économies corrigées
 0.15.2 20261230 15 Ko de mémoire libérés, vraies erreurs affichées et au journal
 0.15.1 20261229 Relevés Enedis : lecture corrigée, manque de mémoire évité
