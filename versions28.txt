@@ -1,3 +1,4 @@
+0.15.2 20261230 15 Ko de mémoire libérés, vraies erreurs affichées et au journal
 0.15.1 20261229 Relevés Enedis : lecture corrigée, manque de mémoire évité
 0.15.0 20261229 Réglages en menus, fournisseurs, consommation simple, Enedis
 0.14.1 20261229 Coût par jour, mois et année, abonnement compris
