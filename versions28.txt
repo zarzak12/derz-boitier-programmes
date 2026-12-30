@@ -1,3 +1,4 @@
+0.17.2 20261230 Relevés Linky plus sûrs, comptes et historique mieux protégés
 0.17.1 20261230 Consommation seulement : au choix, même avec des panneaux
 0.17.0 20261230 Compteur Tuya à deux pinces, PJ-1103A, et son rythme de mesure
 0.16.2 20261230 Vrai coût de chaque jour, d’après les compteurs HP et HC du Linky
